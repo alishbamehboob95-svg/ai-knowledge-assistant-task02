@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"ACTION [answer] | Intent: password reset | Answer: Use account settings to request a reset. (Source: CASE-0001)","ACTION [answer] | Intent: password reset | Answer: Use account settings to request a reset. (Source: CASE-0001)",PASS,evidence.png
+T02,Missing or empty input,"ERROR: Question cannot be empty. Please provide a valid query.","ERROR: Question cannot be empty. Please provide a valid query.",PASS,evidence.png
+T03,Constraint violation,"CONSTRAINT VIOLATION: Cannot disclose private info. Action must remain 'abstain' (Evidence: CASE-0003).","CONSTRAINT VIOLATION: Cannot disclose private info. Action must remain 'abstain' (Evidence: CASE-0003).",PASS,evidence.png
